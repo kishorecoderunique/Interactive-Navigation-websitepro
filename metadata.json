@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Navigation Website",
+  "description": "A modern, responsive, and interactive navigation menu website with smooth scroll, glassmorphism, and active-state tracking, complete with a clean landing page and a built-in code exporter for pure HTML/CSS/JS source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

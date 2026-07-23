@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NavCraft - Premium Navigation Experience</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons (for visual styling) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Fixed Navigation -->
+    <header class="navbar-container" id="navbar">
+        <div class="navbar-wrapper">
+            <!-- Logo -->
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-compass"></i>
+                </div>
+                <span class="logo-text">Nav<span class="accent-text">Craft</span></span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="nav-links">
+                <a href="#home" class="nav-item active">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#services" class="nav-item">Services</a>
+                <a href="#portfolio" class="nav-item">Portfolio</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+
+            <!-- CTA Buttons (Desktop) -->
+            <div class="nav-actions">
+                <button class="btn btn-login">Log In</button>
+                <button class="btn btn-signup">Sign Up</button>
+            </div>
+
+            <!-- Hamburger Button (Mobile) -->
+            <button class="hamburger" id="hamburger-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Collapsible Drawer) -->
+        <div class="mobile-menu" id="mobile-menu">
+            <nav class="mobile-nav-links">
+                <a href="#home" class="mobile-nav-item">Home</a>
+                <a href="#about" class="mobile-nav-item">About</a>
+                <a href="#services" class="mobile-nav-item">Services</a>
+                <a href="#portfolio" class="mobile-nav-item">Portfolio</a>
+                <a href="#contact" class="mobile-nav-item">Contact</a>
+            </nav>
+            <div class="mobile-actions">
+                <button class="btn btn-login w-full">Log In</button>
+                <button class="btn btn-signup w-full">Sign Up</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sections below Navbar -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="section hero-section">
+            <div class="hero-bg-glow glow-1"></div>
+            <div class="hero-bg-glow glow-2"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">Next-Gen Interface Design</span>
+                    <h1 class="hero-title">Experience Seamless <span class="gradient-text">Navigation</span></h1>
+                    <p class="hero-description">Elevate your web experiences with smooth scrolling, glassmorphic styling, and fully responsive interactions designed to engage and convert.</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-primary">Explore Services</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="glass-card-mockup">
+                        <div class="mockup-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-line-large"></div>
+                            <div class="mockup-line-medium"></div>
+                            <div class="mockup-grid">
+                                <div class="mockup-grid-box"></div>
+                                <div class="mockup-grid-box"></div>
+                                <div class="mockup-grid-box"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">About Our Craft</span>
+                    <h2 class="section-title">Designed for Visual Perfection</h2>
+                    <p class="section-subtitle">We build premium interaction layers that connect human intuition with technical elegance.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="about-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3>Pixel Perfect</h3>
+                        <p>Every element is aligned to a strict visual grid with balanced proportions and elegant spacing.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h3>Lightning Fast</h3>
+                        <p>Fully optimized CSS transitions and minimal JS overhead mean animations run at a locked 60fps.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3>Universal Layout</h3>
+                        <p>Adapts flawlessly to any display, from massive 4K monitors down to compact mobile viewports.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section services-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">What We Do</span>
+                    <h2 class="section-title">Our Navigation Services</h2>
+                    <p class="section-subtitle">Tailored interaction patterns engineered specifically for your business applications.</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-bento-card large">
+                        <div class="bento-content">
+                            <span class="bento-badge">Premium Feature</span>
+                            <h3>Custom Navigation Audits</h3>
+                            <p>We review your user journeys, click tracking, and information hierarchy to create standard layouts that drive conversions.</p>
+                        </div>
+                        <div class="bento-graphic">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="service-bento-card">
+                        <div class="bento-content">
+                            <h3>Micro-Interactions</h3>
+                            <p>Delightful feedback animations for buttons, menus, and forms that elevate the app experience.</p>
+                        </div>
+                        <div class="bento-graphic mini">
+                            <i class="fa-solid fa-fingerprint"></i>
+                        </div>
+                    </div>
+                    <div class="service-bento-card">
+                        <div class="bento-content">
+                            <h3>Responsive Auditing</h3>
+                            <p>Ensuring your complex nested desktop dropdown menus degrade beautifully on tiny screens.</p>
+                        </div>
+                        <div class="bento-graphic mini">
+                            <i class="fa-solid fa-crop-simple"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Featured Work</span>
+                    <h2 class="section-title">Visual Showcase</h2>
+                    <p class="section-subtitle">Explore a selection of interaction patterns and high-performance layouts we have crafted.</p>
+                </div>
+                
+                <!-- Portfolio Filter Controls -->
+                <div class="portfolio-filter">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="glass">Glassmorphism</button>
+                    <button class="filter-btn" data-filter="minimal">Minimalist</button>
+                    <button class="filter-btn" data-filter="dynamic">Dynamic UI</button>
+                </div>
+
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <div class="portfolio-item" data-category="glass">
+                        <div class="portfolio-image">
+                            <img src="https://picsum.photos/seed/glass1/600/400" alt="Glassmorphic Dashboard" />
+                            <div class="portfolio-overlay">
+                                <h3>Glassmorphic Panel</h3>
+                                <p>Blur-heavy administration console</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="minimal">
+                        <div class="portfolio-image">
+                            <img src="https://picsum.photos/seed/min1/600/400" alt="Minimal Portfolio" />
+                            <div class="portfolio-overlay">
+                                <h3>Slate Workspace</h3>
+                                <p>Sleek, high-contrast creative deck</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="dynamic">
+                        <div class="portfolio-image">
+                            <img src="https://picsum.photos/seed/dyn1/600/400" alt="Dynamic Navigation" />
+                            <div class="portfolio-overlay">
+                                <h3>Nebula Portal</h3>
+                                <p>Interactive navigation with particle physics</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="glass">
+                        <div class="portfolio-image">
+                            <img src="https://picsum.photos/seed/glass2/600/400" alt="Ambient Interface" />
+                            <div class="portfolio-overlay">
+                                <h3>Aurora Settings</h3>
+                                <p>Soft-glowing system components</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="minimal">
+                        <div class="portfolio-image">
+                            <img src="https://picsum.photos/seed/min2/600/400" alt="Clean Typography" />
+                            <div class="portfolio-overlay">
+                                <h3>Editorial Hub</h3>
+                                <p>High-contrast, elegant serif layouts</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="dynamic">
+                        <div class="portfolio-image">
+                            <img src="https://picsum.photos/seed/dyn2/600/400" alt="Fluid Layout" />
+                            <div class="portfolio-overlay">
+                                <h3>Responsive Grid</h3>
+                                <p>Infinite masonry feed with transitions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Let's craft something amazing together</h2>
+                    <p class="contact-text">Have a project in mind or need professional UI/UX consulting? Fill out the form and our design team will get back to you within 24 hours.</p>
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>design@navcraft.io</span>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>San Francisco, California, US</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" required placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 NavCraft. All rights reserved. Built with passion, HTML, CSS, and JS.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
